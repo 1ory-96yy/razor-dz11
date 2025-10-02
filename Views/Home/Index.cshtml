@@ -1,0 +1,9 @@
+﻿@{
+    ViewData["Title"] = "Головна";
+}
+
+<h1 class="text-primary">@ViewData["Message"]</h1>
+
+<p class="text-success">Номер: @ViewBag.Number</p>
+
+<a asp-controller="Home" asp-action="About" class="btn btn-outline-info">Про нас</a>
